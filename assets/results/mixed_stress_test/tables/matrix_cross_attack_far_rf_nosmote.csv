@@ -1,0 +1,6 @@
+Detector,DoS,Exploits,Backdoor,Analysis,Reconnaissance,Fuzzers,Generic,Shellcode,Worms
+DoS,,99.9,100.0,100.0,100.0,100.0,100.0,97.19,100.0
+Exploits,99.77,,99.8,100.0,99.97,99.95,99.94,100.0,100.0
+Backdoor,98.64,98.94,,100.0,99.55,99.77,98.28,99.63,100.0
+Analysis,87.16,92.68,80.0,,68.75,81.3,61.57,70.41,88.57
+Reconnaissance,97.66,95.98,97.07,100.0,,99.68,98.5,78.09,100.0

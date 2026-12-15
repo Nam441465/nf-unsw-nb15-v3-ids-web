@@ -1,0 +1,6 @@
+Attack,Mode,Total_v3_IAT_Gain_Pct,Top_IAT_Feature,Top_IAT_Rank,N_IAT_In_Top10
+DoS,paper_ratio,0.2163,DST_TO_SRC_IAT_AVG,14,0
+Exploits,paper_ratio,0.169,SRC_TO_DST_IAT_MAX,21,0
+Backdoor,paper_ratio,0.1568,SRC_TO_DST_IAT_MAX,16,0
+Analysis,paper_ratio,0.0337,SRC_TO_DST_IAT_AVG,18,0
+Reconnaissance,paper_ratio,0.1465,SRC_TO_DST_IAT_STDDEV,11,0

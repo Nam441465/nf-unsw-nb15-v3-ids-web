@@ -1,0 +1,11 @@
+Class,All_Rows,All_Conflicting_Rows,All_Pct_Conflicting,Test_Rows,Test_Conflicting_Rows,Test_Pct_Conflicting
+Benign,2024458,0,0.0,452801,0,0.0
+Exploits,42651,297,0.6963,9544,71,0.7439
+Fuzzers,33044,220,0.6658,7394,52,0.7033
+Reconnaissance,16878,123,0.7288,3776,28,0.7415
+Generic,8063,408,5.0602,1806,94,5.2049
+DoS,5945,45,0.7569,1324,4,0.3021
+Backdoor,4621,279,6.0377,1025,54,5.2683
+Shellcode,2378,11,0.4626,534,5,0.9363
+Analysis,1226,0,0.0,274,0,0.0
+Worms,158,1,0.6329,35,0,0.0

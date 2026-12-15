@@ -1,0 +1,11 @@
+Attack,Split,TP,FP,FN,TN,FPR_pct,FNR_pct
+DoS,Paper_Ratio_Test,1326,0,1,7547,0.0,0.0754
+DoS,Full_478k_CrossCheck,1326,38,1,452763,0.0084,0.0754
+Exploits,Paper_Ratio_Test,9535,0,2,19920,0.0,0.021
+Exploits,Full_478k_CrossCheck,9535,10,2,452791,0.0022,0.021
+Backdoor,Paper_Ratio_Test,1033,0,1,41289,0.0,0.0967
+Backdoor,Full_478k_CrossCheck,1033,6,1,452795,0.0013,0.0967
+Analysis,Paper_Ratio_Test,273,0,1,9519,0.0,0.365
+Analysis,Full_478k_CrossCheck,273,22,1,452779,0.0049,0.365
+Reconnaissance,Paper_Ratio_Test,3774,0,0,25093,0.0,0.0
+Reconnaissance,Full_478k_CrossCheck,3774,9,0,452792,0.002,0.0

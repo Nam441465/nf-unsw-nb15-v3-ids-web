@@ -1,0 +1,6 @@
+Attack,n_estimators,min_samples_leaf,max_features,class_weight
+DoS,400,1,sqrt,None
+Exploits,300,2,sqrt,None
+Backdoor,400,1,sqrt,None
+Analysis,400,3,sqrt,balanced
+Reconnaissance,400,1,sqrt,None

@@ -1,0 +1,6 @@
+Attack,Mode,N_Features,CV_PR_AUC,Threshold_Fine,Threshold_Paper,Val_F1,Test_Accuracy,Test_Precision,Test_Recall,Test_F1,Test_F1_PaperGrid,Test_PR_AUC,Test_TP,Test_FP,Test_FN,Test_TN,Full478k_Precision,Full478k_Recall,Full478k_F1,Full478k_F1_PaperGrid,Full478k_PR_AUC,Full478k_FP,Full478k_FN,IAT_Gain_Pct,CV_Time_s,Train_Time_s,Test_Pred_ms,Full478k_Pred_ms,Model_Size_KB
+DoS,paper_ratio,49,1.0,0.78,0.75,1.0,0.9999,1.0,0.9992,0.9996,0.9996,1.0,1326,0,1,7547,0.9721,0.9992,0.9855,0.9848,0.9995,38,1,0.2163,69.631,0.89,9.41,304.27,54.7
+Exploits,paper_ratio,49,1.0,0.94,0.93,1.0,0.9999,1.0,0.9998,0.9999,0.9999,1.0,9535,0,2,19920,0.999,0.9998,0.9994,0.9992,1.0,10,2,0.169,191.004,2.54,25.0,470.8,91.39
+Backdoor,paper_ratio,49,0.9999,0.51,0.51,1.0,1.0,1.0,0.999,0.9995,0.9995,1.0,1033,0,1,41289,0.9942,0.999,0.9966,0.9966,0.9998,6,1,0.1568,195.891,2.014,24.19,303.71,66.39
+Analysis,paper_ratio,49,1.0,0.5,0.5,1.0,0.9999,1.0,0.9964,0.9982,0.9982,1.0,273,0,1,9519,0.9254,0.9964,0.9596,0.9596,0.998,22,1,0.0337,32.323,0.399,3.8,133.17,24.25
+Reconnaissance,paper_ratio,49,1.0,0.81,0.81,1.0,1.0,1.0,1.0,1.0,1.0,1.0,3774,0,0,25093,0.9976,1.0,0.9988,0.9988,1.0,9,0,0.1465,147.561,2.037,18.27,355.68,67.85

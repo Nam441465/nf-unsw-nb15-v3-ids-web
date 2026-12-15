@@ -1,0 +1,4 @@
+Model,Filtered_Macro_F1,Mixed_Macro_F1,Macro_F1_Drop,Total_FP_Benign,Total_FP_OtherAtk
+RF_NoSMOTE,0.9624,0.2,0.7623,454,107289
+RF_SMOTE,0.9628,0.2,0.7628,478,107173
+XGB_PaperRatio,0.9696,0.2006,0.769,398,105578

@@ -1,0 +1,11 @@
+Class,Is_Paper_Target,Support,Unavoidable_Errors,Max_Recall_Upper_Bound,Actual_Recall,Actual_F1,Gap
+Benign,False,452801,0,1.0,1.0,1.0,0.0
+Exploits,True,9544,0,1.0,0.7534,0.778,0.2466
+Fuzzers,False,7394,33,0.9955,0.9003,0.7872,0.0952
+Reconnaissance,True,3776,26,0.9931,0.6965,0.7346,0.2966
+Generic,False,1806,42,0.9767,0.7043,0.7608,0.2724
+DoS,True,1324,4,0.997,0.3663,0.4556,0.6307
+Backdoor,True,1025,54,0.9473,0.2732,0.3498,0.6741
+Shellcode,False,534,5,0.9906,0.6086,0.6828,0.382
+Analysis,True,274,0,1.0,0.6423,0.449,0.3577
+Worms,False,35,0,1.0,0.7143,0.7042,0.2857

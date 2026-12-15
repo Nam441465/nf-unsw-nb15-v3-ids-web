@@ -1,0 +1,6 @@
+Attack,Accuracy,Precision,Recall,F1_Score,PR_AUC,Best_k,Best_k_by_Val
+DoS,0.9997,0.9977,1.0,0.9989,1.0,15,15
+Exploits,0.9998,0.9996,0.9999,0.9997,1.0,35,35
+Backdoor,0.9998,0.9961,0.9971,0.9966,0.9999,20,20
+Analysis,0.9998,0.9928,1.0,0.9964,1.0,5,5
+Reconnaissance,0.9998,0.9997,0.9989,0.9993,1.0,20,20

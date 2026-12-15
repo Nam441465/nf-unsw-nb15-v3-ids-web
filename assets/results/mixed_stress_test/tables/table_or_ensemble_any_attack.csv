@@ -1,0 +1,4 @@
+Model_OR_Ensemble,Precision,Recall,F1,FP_Benign,FN_AnyAttack
+RF_NoSMOTE,0.9912,1.0,0.9956,228,0
+RF_SMOTE,0.9911,1.0,0.9955,232,0
+XGB_PaperRatio,0.992,1.0,0.996,208,0

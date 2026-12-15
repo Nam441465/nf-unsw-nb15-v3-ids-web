@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: nf-unsw-nb15-v3-ids
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: RENDER
+        value: "true"
+      - key: LOAD_RF_10
+        value: "0"

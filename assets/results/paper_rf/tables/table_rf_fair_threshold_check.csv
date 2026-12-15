@@ -1,0 +1,11 @@
+Attack,Condition,Best_k,Paper_Grid_Thresh,Paper_Grid_Test_F1,Fine_Grid_Thresh,Fine_Grid_Val_F1,Fine_Grid_Test_F1,Fine_Grid_Test_FP,Fine_Grid_Test_FN,Paper_Grid_Full478k_F1,Fine_Grid_Full478k_F1,Fine_Grid_Full478k_FP,Fine_Grid_Full478k_FN
+DoS,Without SMOTE,15,0.39,0.9989,0.46,0.9991,0.9989,3,0,0.9291,0.9403,168,0
+DoS,With SMOTE,25,0.5,0.9985,0.55,0.9991,0.9985,4,0,0.9321,0.9377,176,0
+Exploits,Without SMOTE,35,0.59,0.9997,0.67,0.9999,0.9997,3,2,0.9935,0.9952,90,2
+Exploits,With SMOTE,15,0.41,0.9997,0.6,0.9999,0.9997,4,1,0.9925,0.9941,112,1
+Backdoor,Without SMOTE,20,0.38,0.9966,0.41,0.9989,0.9961,4,4,0.9761,0.9775,43,4
+Backdoor,With SMOTE,30,0.55,0.9976,0.56,1.0,0.9976,4,1,0.9762,0.9766,48,1
+Analysis,Without SMOTE,5,0.05,0.9964,0.51,1.0,0.9964,1,1,0.9179,0.9479,29,1
+Analysis,With SMOTE,10,0.05,0.9982,0.31,1.0,0.9964,1,1,0.9195,0.9479,29,1
+Reconnaissance,Without SMOTE,20,0.75,0.9993,0.78,1.0,0.9993,1,4,0.9953,0.9954,31,4
+Reconnaissance,With SMOTE,35,0.73,0.9996,0.79,0.9997,0.9993,1,4,0.9939,0.9941,41,4

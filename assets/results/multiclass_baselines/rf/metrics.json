@@ -1,0 +1,115 @@
+{
+  "model": "RandomForest_10Class",
+  "dataset": "NF-UNSW-NB15-v3_full_dedup",
+  "n_classes": 10,
+  "class_names": [
+    "Benign",
+    "Exploits",
+    "Fuzzers",
+    "Reconnaissance",
+    "Generic",
+    "DoS",
+    "Backdoor",
+    "Shellcode",
+    "Analysis",
+    "Worms"
+  ],
+  "n_features": 47,
+  "best_params": {
+    "n_estimators": 150,
+    "max_depth": 20,
+    "min_samples_leaf": 2,
+    "max_features": "sqrt",
+    "weight_mode": "sqrt_balanced",
+    "n_jobs": 12
+  },
+  "val_multipliers": [
+    1.0,
+    1.15,
+    0.95,
+    1.0,
+    0.65,
+    1.6,
+    1.25,
+    0.8,
+    0.5,
+    0.4
+  ],
+  "val_summary_default": {
+    "accuracy": 0.9856395402702399,
+    "macro_f1_10class": 0.665237389605906,
+    "weighted_f1_10class": 0.9852713309162038,
+    "macro_f1_5targets": 0.5363367343911499,
+    "macro_precision_10class": 0.6804863223799333,
+    "macro_recall_10class": 0.7016800227786224,
+    "macro_ovr_pr_auc": 0.6826827479894906,
+    "benign_fpr_pct": 0.0057,
+    "benign_false_alarms": 11
+  },
+  "val_summary_tuned": {
+    "accuracy": 0.9856395402702399,
+    "macro_f1_10class": 0.675945360554213,
+    "weighted_f1_10class": 0.9854899269897214,
+    "macro_f1_5targets": 0.5515778527549784,
+    "macro_precision_10class": 0.6850810317331877,
+    "macro_recall_10class": 0.6993916121133525,
+    "macro_ovr_pr_auc": 0.6826827479894906,
+    "benign_fpr_pct": 0.0057,
+    "benign_false_alarms": 11
+  },
+  "test_summary_default": {
+    "accuracy": 0.9858018486436105,
+    "macro_f1_10class": 0.6716477111120435,
+    "weighted_f1_10class": 0.9854517252552006,
+    "macro_f1_5targets": 0.546753315516464,
+    "macro_precision_10class": 0.6883790184189992,
+    "macro_recall_10class": 0.7067370905383619,
+    "macro_ovr_pr_auc": 0.7066696597088976,
+    "benign_fpr_pct": 0.0077,
+    "benign_false_alarms": 35
+  },
+  "test_summary_tuned": {
+    "accuracy": 0.9854319527369162,
+    "macro_f1_10class": 0.6642673426776002,
+    "weighted_f1_10class": 0.9853415758959952,
+    "macro_f1_5targets": 0.5434403985066913,
+    "macro_precision_10class": 0.6845597554427881,
+    "macro_recall_10class": 0.6750568634031813,
+    "macro_ovr_pr_auc": 0.7066696597088976,
+    "benign_fpr_pct": 0.0086,
+    "benign_false_alarms": 39
+  },
+  "derived_binary_benign_vs_attack": {
+    "default_05": {
+      "accuracy": 0.9998746115570528,
+      "precision": 0.9977105161039969,
+      "recall": 0.9999611076540137,
+      "f1": 0.9988345441125054,
+      "TP": 25711,
+      "FP": 59,
+      "FN": 1,
+      "TN": 452742,
+      "pr_auc": 0.9999975335897546
+    },
+    "val_tuned": {
+      "accuracy": 0.9999393955859088,
+      "precision": 0.9990672729392561,
+      "recall": 0.9998055382700685,
+      "f1": 0.9994362692688996,
+      "TP": 25707,
+      "FP": 24,
+      "FN": 5,
+      "TN": 452777,
+      "pr_auc": 0.9999975335897546,
+      "val_threshold": 0.8
+    }
+  },
+  "timing": {
+    "best_fit_time_sec": 93.857,
+    "total_search_time_sec": 713.62,
+    "test_predict_time_ms": 2221.45,
+    "test_throughput_flows_per_sec": 215405.4,
+    "total_script_time_sec": 751.578
+  },
+  "model_size_kb": 67370.12
+}

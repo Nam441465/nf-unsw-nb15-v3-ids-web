@@ -1,0 +1,11 @@
+Attack,Is_Paper_Target,Raw_Rows,Same_Attack_Dupes_Removed,Dup_Pct,Clean_Unique_Rows,Clean_Share_Pct
+Benign,False,2237731,213273,9.53,2024458,94.6264
+Exploits,True,42748,97,0.23,42651,1.9936
+Fuzzers,False,33816,772,2.28,33044,1.5445
+Generic,False,19651,11588,58.97,8063,0.3769
+Reconnaissance,True,17074,196,1.15,16878,0.7889
+DoS,True,5980,35,0.59,5945,0.2779
+Backdoor,True,4659,38,0.82,4621,0.216
+Shellcode,False,2381,3,0.13,2378,0.1112
+Analysis,True,1226,0,0.0,1226,0.0573
+Worms,False,158,0,0.0,158,0.0074
