@@ -122,8 +122,15 @@ def _read_csv_records(path: Path, limit: int | None = None) -> list[dict[str, An
     if limit is not None:
         df = df.head(limit)
     df = df.replace([np.inf, -np.inf], np.nan)
-    records = df.where(pd.notna(df), None).to_dict("records")
-    return json.loads(json.dumps(records, default=_json_default))
+    raw_records = df.to_dict("records")
+    clean_records = [
+        {
+            k: (None if (v is None or (isinstance(v, (float, np.floating)) and (np.isnan(v) or np.isinf(v)))) else v)
+            for k, v in row.items()
+        }
+        for row in raw_records
+    ]
+    return json.loads(json.dumps(clean_records, default=_json_default, allow_nan=False))
 
 
 def _load_confusion_csv(path: Path) -> dict[str, Any]:
@@ -2053,7 +2060,7 @@ initApp();
 def make_handler(state: AppState):
     class Handler(BaseHTTPRequestHandler):
         def _send_json(self, payload: Any, status: int = 200) -> None:
-            body = json.dumps(payload, default=_json_default, ensure_ascii=False).encode("utf-8")
+            body = json.dumps(payload, default=_json_default, ensure_ascii=False, allow_nan=False).encode("utf-8")
             self.send_response(status)
             self.send_header("Content-Type", "application/json; charset=utf-8")
             self.send_header("Content-Length", str(len(body)))
